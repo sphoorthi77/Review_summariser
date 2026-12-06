@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bukhara | AI Review Intelligence</title>
+  <link rel="stylesheet" href="/static/css/styles.css?v=8" />
+</head>
+<body>
+  <!-- Top Sticky Header -->
+  <header class="top-header">
+    <div class="container header-inner">
+      <div class="brand-block">
+        <div class="brand-mark" aria-hidden="true">B</div>
+        <div>
+          <h1 class="brand-title">Bukhara <span class="divider">|</span> AI Review Intelligence</h1>
+          <p class="brand-subtitle">
+            Understand customer feedback, identify recurring themes and prepare thoughtful responses for human approval.
+          </p>
+        </div>
+      </div>
+
+      <div class="status-strip" aria-label="System and dataset status">
+        <div class="status-pill" id="header-dataset-pill">
+          <span class="pill-label">Dataset</span>
+          <strong id="header-dataset-name">Loading...</strong>
+        </div>
+        <div class="status-pill">
+          <span class="pill-label">Reviews</span>
+          <strong id="header-reviews-count">—</strong>
+        </div>
+        <div class="status-pill">
+          <span class="pill-label">Analysis</span>
+          <strong id="header-analysis-status">—</strong>
+        </div>
+        <div class="status-pill groq-pill" id="header-groq-pill">
+          <span class="status-dot" id="groq-dot"></span>
+          <strong id="header-groq-status">Checking...</strong>
+          <button type="button" class="btn-inline" id="btn-verify-groq" title="Test live Groq connection">
+            Verify
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- Notification Banner -->
+    <div id="global-alert" class="alert hidden" role="status" aria-live="polite"></div>
+
+    <!-- Section 1: Dataset Selection Cards -->
+    <section class="section-block" aria-labelledby="dataset-section-title">
+      <div class="section-header-row">
+        <div>
+          <h2 id="dataset-section-title" class="section-title">Select Review Dataset</h2>
+          <p class="section-caption">
+            Each dataset is processed, cached, and approved independently. Switching datasets never mixes results.
+          </p>
+        </div>
+      </div>
+
+      <div class="dataset-cards-grid" id="dataset-cards-grid">
+        <!-- Populated dynamically from /api/datasets -->
+        <div class="dataset-card skeleton">Loading dataset metadata...</div>
+        <div class="dataset-card skeleton">Loading dataset metadata...</div>
+      </div>
+    </section>
+
+    <!-- Section 2: Pipeline Controls -->
+    <section class="section-block control-panel" aria-labelledby="pipeline-section-title">
+      <div class="control-row">
+        <div>
+          <div class="active-dataset-tag" id="active-dataset-banner">Active Dataset: —</div>
+          <h2 id="pipeline-section-title" class="section-title">AI Theme &amp; Response Pipeline</h2>
+          <p class="section-caption" id="pipeline-caption">
+            Processes reviews in resumable batches via Groq API with Python/Pandas validation and aggregation.
+          </p>
+        </div>
+
+        <div class="control-actions">
+          <div class="control-field">
+            <label for="input-selection-mode">Review selection</label>
+            <select id="input-selection-mode">
+              <option value="all">All reviews in dataset</option>
+              <option value="first_n">First N reviews (Custom limit)</option>
+              <option value="last_n">Last N reviews</option>
+              <option value="range">Custom range (From – To)</option>
+            </select>
+          </div>
+          <div class="control-field hidden" id="wrap-custom-limit">
+            <label for="input-custom-limit">Custom count</label>
+            <input type="number" id="input-custom-limit" min="1" max="5000" value="100" placeholder="e.g. 250" />
+          </div>
+          <div class="control-field-pair hidden" id="wrap-custom-range">
+            <div class="control-field">
+              <label for="input-range-start">From row #</label>
+              <input type="number" id="input-range-start" min="1" max="5000" value="1" placeholder="e.g. 3000" />
+            </div>
+            <div class="control-field">
+              <label for="input-range-end">To row #</label>
+              <input type="number" id="input-range-end" min="1" max="5000" value="100" placeholder="e.g. 3700" />
+            </div>
+          </div>
+          <div class="control-field">
+            <label for="input-batch-size">Batch size</label>
+            <select id="input-batch-size">
+              <option value="5" selected>5 per batch</option>
+              <option value="10">10 per batch</option>
+              <option value="15">15 per batch</option>
+              <option value="20">20 per batch</option>
+            </select>
+          </div>
+          <div class="control-field">
+            <label for="input-stage">Pipeline stage</label>
+            <select id="input-stage">
+              <option value="all" selected>Themes + Draft Responses</option>
+              <option value="themes_only">Themes Only</option>
+              <option value="responses_only">Draft Responses Only</option>
+            </select>
+          </div>
+          <div class="control-buttons">
+            <button type="button" class="btn btn-primary" id="btn-run-analysis">
+              Run / Resume Analysis
+            </button>
+            <button type="button" class="btn btn-secondary" id="btn-reset-analysis" title="Clear saved results for this dataset only">
+              Reset Dataset
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div id="progress-panel" class="progress-panel hidden">
+        <div class="progress-top">
+          <span id="progress-message">Processing...</span>
+          <span id="progress-meta">0 / 0 batches</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="progress-fill" style="width: 0%"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Overview KPI Cards -->
+    <section class="section-block" aria-labelledby="overview-title">
+      <div class="section-header-row">
+        <h2 id="overview-title" class="section-title">Dataset &amp; Analysis Overview</h2>
+        <div class="status-strip">
+          <span class="meta-chip hidden" id="scope-chip">Scope: All</span>
+          <button type="button" class="btn-inline hidden" id="btn-clear-scope">Show Full Dataset</button>
+          <span class="meta-chip" id="date-range-chip">Date Range: —</span>
+        </div>
+      </div>
+
+      <div class="kpi-grid">
+        <article class="kpi-card">
+          <span class="kpi-label">Total Reviews Analysed</span>
+          <strong class="kpi-value" id="kpi-analyzed">0</strong>
+          <span class="kpi-sub" id="kpi-analyzed-sub">of 0 loaded reviews</span>
+        </article>
+        <article class="kpi-card">
+          <span class="kpi-label">Positive Reviews</span>
+          <strong class="kpi-value text-emerald" id="kpi-positive">0</strong>
+          <span class="kpi-sub" id="kpi-positive-sub">Rating ≥ 4★: 0</span>
+        </article>
+        <article class="kpi-card">
+          <span class="kpi-label">Negative Reviews</span>
+          <strong class="kpi-value text-rose" id="kpi-negative">0</strong>
+          <span class="kpi-sub" id="kpi-negative-sub">Rating ≤ 2★: 0</span>
+        </article>
+        <article class="kpi-card">
+          <span class="kpi-label">Average Rating</span>
+          <strong class="kpi-value" id="kpi-avg-rating">0.00 ★</strong>
+          <span class="kpi-sub" id="kpi-rating-sub">Calculated from source CSV</span>
+        </article>
+        <article class="kpi-card">
+          <span class="kpi-label">Themes Identified</span>
+          <strong class="kpi-value" id="kpi-themes">0</strong>
+          <span class="kpi-sub">Consolidated distinct themes</span>
+        </article>
+        <article class="kpi-card kpi-highlight">
+          <span class="kpi-label">Awaiting Human Approval</span>
+          <strong class="kpi-value text-amber" id="kpi-pending">0</strong>
+          <span class="kpi-sub" id="kpi-approved-sub">0 approved · 0 rejected</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- Workspace Navigation Tabs -->
+    <nav class="workspace-tabs" aria-label="Workspace sections">
+      <button type="button" class="tab-btn active" data-tab="themes">Theme Intelligence</button>
+      <button type="button" class="tab-btn" data-tab="explorer">Review Explorer</button>
+      <button type="button" class="tab-btn" data-tab="responses">
+        Human Approval Queue <span class="tab-badge" id="tab-pending-badge">0</span>
+      </button>
+      <button type="button" class="tab-btn" data-tab="exports">Exports &amp; Data Audit</button>
+    </nav>
+
+    <!-- Tab 1: Theme Intelligence -->
+    <section class="tab-panel active" id="tab-themes">
+      <div class="charts-grid">
+        <div class="card chart-card">
+          <div class="card-header">
+            <h3>Theme Frequency (% of Analysed Reviews)</h3>
+            <span class="card-subtitle">Reviews mentioning each theme (primary or secondary)</span>
+          </div>
+          <div id="chart-theme-frequency" class="chart-container">
+            <div class="empty-state">Run theme analysis to view theme frequencies.</div>
+          </div>
+        </div>
+
+        <div class="card chart-card">
+          <div class="card-header">
+            <h3>Rating &amp; Sentiment Distribution</h3>
+            <span class="card-subtitle">Star ratings (CSV) vs AI text sentiment</span>
+          </div>
+          <div id="chart-distributions" class="chart-container">
+            <div class="empty-state">Loading distribution charts...</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h3>Identified Themes Breakdown</h3>
+            <p class="card-subtitle" id="methodology-note">
+              Counts unique reviews per theme and separates primary vs secondary mentions.
+            </p>
+          </div>
+        </div>
+        <div id="themes-list" class="themes-grid">
+          <div class="empty-state">No themes identified yet for this dataset.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tab 2: Review Explorer -->
+    <section class="tab-panel" id="tab-explorer">
+      <div class="card">
+        <div class="card-header explorer-controls">
+          <div class="filter-group search-group">
+            <label for="explorer-search">Search reviews</label>
+            <input type="search" id="explorer-search" placeholder="Search ID, title, review text, theme..." />
+          </div>
+          <div class="filter-group">
+            <label for="filter-rating">Rating</label>
+            <select id="filter-rating">
+              <option value="">All ratings</option>
+              <option value="5">5 Stars</option>
+              <option value="4">4 Stars</option>
+              <option value="3">3 Stars</option>
+              <option value="2">2 Stars</option>
+              <option value="1">1 Star</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="filter-theme">Theme</label>
+            <select id="filter-theme">
+              <option value="">All themes</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="filter-sentiment">Sentiment</label>
+            <select id="filter-sentiment">
+              <option value="">All sentiments</option>
+              <option value="Positive">Positive</option>
+              <option value="Mixed">Mixed</option>
+              <option value="Neutral">Neutral</option>
+              <option value="Negative">Negative</option>
+            </select>
+          </div>
+          <div class="filter-group">
+            <label for="filter-approval">Approval / Analysis</label>
+            <select id="filter-approval">
+              <option value="">All reviews</option>
+              <option value="__analyzed__">Analysed only</option>
+              <option value="__not_analyzed__">Not yet analysed</option>
+              <option value="Pending Review">Pending Review</option>
+              <option value="Approved">Approved</option>
+              <option value="Edited and Approved">Edited and Approved</option>
+              <option value="Rejected">Rejected</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="table-meta-bar">
+          <span id="explorer-count-label">Showing 0 reviews</span>
+          <div class="pagination-controls">
+            <button type="button" class="btn btn-sm btn-secondary" id="explorer-prev">Previous</button>
+            <span id="explorer-page-info">Page 1 of 1</span>
+            <button type="button" class="btn btn-sm btn-secondary" id="explorer-next">Next</button>
+          </div>
+        </div>
+
+        <div class="table-wrapper">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Review ID</th>
+                <th>Rating</th>
+                <th>Title &amp; Excerpt</th>
+                <th>Identified Themes</th>
+                <th>Sentiment</th>
+                <th>Response Status</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="explorer-tbody">
+              <tr><td colspan="7" class="empty-cell">Loading reviews...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tab 3: Human-in-the-Loop Response Management -->
+    <section class="tab-panel" id="tab-responses">
+      <div class="card approval-toolbar">
+        <div class="approval-filter-pills" role="group" aria-label="Filter approval queue">
+          <button type="button" class="filter-pill active" data-approval-filter="all">All Drafts</button>
+          <button type="button" class="filter-pill" data-approval-filter="Pending Review">Pending Review</button>
+          <button type="button" class="filter-pill" data-approval-filter="Approved">Approved</button>
+          <button type="button" class="filter-pill" data-approval-filter="Edited and Approved">Edited &amp; Approved</button>
+          <button type="button" class="filter-pill" data-approval-filter="Rejected">Rejected</button>
+        </div>
+        <div class="approval-search-wrap">
+          <input type="search" id="approval-search" placeholder="Filter queue by review ID or text..." />
+          <div class="pagination-controls">
+            <button type="button" class="btn btn-sm btn-secondary" id="approval-prev">Prev</button>
+            <span id="approval-page-info">Page 1 of 1</span>
+            <button type="button" class="btn btn-sm btn-secondary" id="approval-next">Next</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="approval-queue-list" class="approval-queue-list">
+        <div class="empty-state">No AI draft responses generated yet. Run the pipeline above to generate drafts for human review.</div>
+      </div>
+    </section>
+
+    <!-- Tab 4: Exports & Data Validation Audit -->
+    <section class="tab-panel" id="tab-exports">
+      <div class="exports-grid">
+        <div class="card">
+          <div class="card-header">
+            <h3>Export Structured Reports (CSV)</h3>
+            <p class="card-subtitle">
+              Exports reflect only the active dataset (<strong id="export-dataset-label">—</strong>) and keep approved responses strictly separated from pending or rejected drafts.
+            </p>
+          </div>
+          <div class="export-buttons-grid">
+            <div class="export-item">
+              <div>
+                <h4>Theme Analysis Report</h4>
+                <p>Theme counts, review percentages, sentiment split, and key observations.</p>
+              </div>
+              <button type="button" class="btn btn-secondary" data-export="themes">Download CSV</button>
+            </div>
+            <div class="export-item">
+              <div>
+                <h4>Review-Level Theme Classifications</h4>
+                <p>Every review with its original ID, text, primary/secondary themes, sentiment, and explanation.</p>
+              </div>
+              <button type="button" class="btn btn-secondary" data-export="classifications">Download CSV</button>
+            </div>
+            <div class="export-item">
+              <div>
+                <h4>All AI-Generated Response Drafts</h4>
+                <p>All AI drafts with labels, current approval status, and human edits.</p>
+              </div>
+              <button type="button" class="btn btn-secondary" data-export="drafts">Download CSV</button>
+            </div>
+            <div class="export-item export-item-highlight">
+              <div>
+                <h4>Human-Approved Responses Only</h4>
+                <p>Only responses marked Approved or Edited and Approved by a human reviewer.</p>
+              </div>
+              <button type="button" class="btn btn-primary" data-export="approved">Download Approved CSV</button>
+            </div>
+            <div class="export-item">
+              <div>
+                <h4>Rejected Responses (For Evaluation)</h4>
+                <p>Drafts rejected during human review for quality evaluation and prompt improvement.</p>
+              </div>
+              <button type="button" class="btn btn-secondary" data-export="rejected">Download CSV</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h3>Dataset Integrity &amp; Validation Audit</h3>
+            <p class="card-subtitle">Automated checks performed by Python &amp; Pandas on CSV ingestion.</p>
+          </div>
+          <div id="audit-details" class="audit-details">
+            Loading audit metrics...
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal for Full Review Inspection -->
+  <div id="review-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="modal-id" id="modal-review-id">review_id</span>
+          <h3 id="modal-title">Review Details</h3>
+        </div>
+        <button type="button" class="btn-close" id="modal-close" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" id="modal-jump-approval">Open in Approval Queue</button>
+        <button type="button" class="btn btn-primary" id="modal-done">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script src="/static/js/app.js?v=8"></script>
+</body>
+</html>

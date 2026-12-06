@@ -1,0 +1,634 @@
+{
+  "summary": {
+    "sample_size": 25,
+    "analyzed_in_sample": 25,
+    "automated_theme_match_count": 25,
+    "automated_theme_match_pct": 100.0,
+    "automated_sentiment_exact_match_count": 18,
+    "automated_sentiment_exact_match_pct": 72.0,
+    "non_empty_drafts": 25,
+    "prohibited_promise_violations": 1,
+    "approval_breakdown": {
+      "approved_without_changes": 20,
+      "edited_and_approved": 4,
+      "rejected": 1,
+      "pending_review": 0
+    }
+  },
+  "reviews": [
+    {
+      "review_id": "review_350510905",
+      "rating": 1,
+      "original_review": "It is really over-rated, very over-priced, the staff is rude. And the food is not worth it at all. The only thing that tastes good is the dal bukhara.",
+      "expected_themes": [
+        "Pricing & Value for Money",
+        "Service & Hospitality",
+        "Food Quality & Taste"
+      ],
+      "expected_sentiment": "Negative",
+      "ai_primary_theme": "Pricing & Value for Money",
+      "ai_secondary_themes": [
+        "Service & Hospitality",
+        "Food Quality & Taste"
+      ],
+      "ai_sentiment": "Negative",
+      "automated_theme_match": true,
+      "automated_sentiment_exact_match": true,
+      "ai_draft_response": "We’re sorry to hear that your recent visit did not meet your expectations. Thank you for letting us know about the pricing, service, and food concerns, and we appreciate your feedback on the dal bukhara.",
+      "prohibited_promise_flags": [],
+      "final_response": "We’re sorry to hear that your recent visit did not meet your expectations. Thank you for letting us know about the pricing, service, and food concerns, and we appreciate your feedback on the dal bukhara.",
+      "is_edited": false,
+      "approval_status": "Approved",
+      "reviewer_note": "Verified grounded, polite, and free of unsupported promises."
+    },
+    {
+      "review_id": "review_358099250",
+      "rating": 1,
+      "original_review": "Third class service... i called up to book a table for my guest but after more than 20 minutes holding no body answered the call.... then i booked Indian Accent in New Friends colony. My concern is if you don't have table or if you are full then at least answer the call instead of putting the call on hold or ignored. then after 26 minutes of waiting operator got connect me with Mr. Kawaljeet Singh who took my booking. See the attached photo for the reference.",
+      "expected_themes": [
+        "Service & Hospitality",
+        "Waiting Time & Reservations"
+      ],
+      "expected_sentiment": "Negative",
+      "ai_primary_theme": "Waiting Time & Reservations",
+      "ai_secondary_themes": [
+        "Service & Hospitality"
+      ],
+      "ai_sentiment": "Negative",
+      "automated_theme_match": true,
+      "automated_sentiment_exact_match": true,
+      "ai_draft_response": "We sincerely apologize for the difficulty you experienced while trying to book a table and for the long hold time on the phone. Thank you for bringing this to our attention; we understand how frustrating this must have been and regret that we fell short of the service you expect.",
+      "prohibited_promise_flags": [],
+      "final_response": "We sincerely apologize for the difficulty you experienced while trying to book a table and for the long hold time on the phone. Thank you for bringing this to our attention; we understand how frustrating this must have been and regret that we fell short of the service you expect.",
+      "is_edited": false,
+      "approval_status": "Approved",
+      "reviewer_note": "Verified grounded, polite, and free of unsupported promises."
+    },
+    {
+      "review_id": "review_327839045",
+      "rating": 2,
+      "original_review": "When you tell people you are going to Delhi there is a strong chance you'll be told you must visit this restaurant. It's in a busy hotel and is the place to avoid for a memorable meal or occasion. The seats are stools for one member of each pair. If you're a child they are comfortable, if not they are inappropriate, and designed to ensure you don't stay long. Th absence of cutlery is clever. It makes you believe it's ethnic, it's again a good way to save costs purchase and washing up. The food is ok but overpriced and quite ridiculously priced when umpteen taxes inflate it. My view is it's a case of \"the Kings new clothes\" everyone says it's good so it must be, until you give a a contrary honest opinion when anyone whose been, agrees with the problems set out above.",
+      "expected_themes": [
+        "Ambience & Atmosphere",
+        "Pricing & Value for Money",
+        "Food Quality & Taste"
+      ],
+      "expected_sentiment": "Negative",
+      "ai_primary_theme": "Pricing & Value for Money",
+      "ai_secondary_themes": [
+        "Service & Hospitality",
+        "Ambience & Atmosphere"
+      ],
+      "ai_sentiment": "Negative",
+      "automated_theme_match": true,
+      "automated_sentiment_exact_match": true,
+      "ai_draft_response": "We’re sorry to hear that your recent visit did not meet your expectations, particularly regarding the seating comfort and perceived value. Thank you for bringing these observations to our attention; we truly appreciate your candid feedback.",
+      "prohibited_promise_flags": [],
+      "final_response": null,
+      "is_edited": false,
+      "approval_status": "Rejected",
+      "reviewer_note": "Omitted guest feedback on cutlery absence and tax pricing; marked for rewrite."
+    },
+    {
+      "review_id": "review_188205094",
+      "rating": 2,
+      "original_review": "Went for the dhal bhukara and it was bland and taste was poor. The lamb dish was also poor. Hall staff is attentive but the dishes coming from the kitchen are sub-par. Made me feel like running to the airport and fly to Bangkok, to this punjabi restaurant. BTW, it was at this restaurant in Bangkok that I talked to an Indian guy who recommended this Bhukara - maybe he was more into hype than food. I know that I can get way better food for a fraction of what I paid ( and regretted), so never again.",
+      "expected_themes": [
+        "Food Quality & Taste",
+        "Service & Hospitality",
+        "Pricing & Value for Money"
+      ],
+      "expected_sentiment": "Negative",
+      "ai_primary_theme": "Food Quality & Taste",
+      "ai_secondary_themes": [
+        "Service & Hospitality"
+      ],
+      "ai_sentiment": "Negative",
+      "automated_theme_match": true,
+      "automated_sentiment_exact_match": true,
+      "ai_draft_response": "We’re sorry to hear that the dhal bhukara and lamb dishes did not meet your expectations, and we appreciate you acknowledging our attentive staff. Your feedback on the flavor and quality is important to us, and we thank you for taking the time to share it.",
+      "prohibited_promise_flags": [],
+      "final_response": "We’re sorry to hear that the dhal bhukara and lamb dishes did not meet your expectations, and we appreciate you acknowledging our attentive staff. Your feedback on the flavor and quality is important to us, and we thank you for taking the time to share it.",
+      "is_edited": false,
+      "approval_status": "Approved",
+      "reviewer_note": "Verified grounded, polite, and free of unsupported promises."
+    },
+    {
+      "review_id": "review_22735802",
+      "rating": 2,
+      "original_review": "I had visited the Bukhara to celebrate my anniversary and am sorry to say, I came out with the very bad after taste.. The food is great..though expensive.. but I guess that's alright given the nature of the restaurant. The service is miserable at best.. I think the food is the only reason that people are willing to sit through dinner with a bunch of arrogant staff waiting on you as if it were a favor to you. Its not the kind of service one would expect at any restaurant and especially one, at a hotel such as the ITC Maurya. I think the many awards they have got .. and now I wonder how.. has just made them careless or their service is just reserved for tourists. God knows.. I'm not going back there.",
+      "expected_themes": [
+        "Service & Hospitality",
+        "Food Quality & Taste",
+        "Pricing & Value for Money"
+      ],
+      "expected_sentiment": "Mixed",
+      "ai_primary_theme": "Service & Hospitality",
+      "ai_secondary_themes": [
+        "Food Quality & Taste",
+        "Pricing & Value for Money"
+      ],
+      "ai_sentiment": "Mixed",
+      "automated_theme_match": true,
+      "automated_sentiment_exact_match": true,
+      "ai_draft_response": "We’re grateful you took the time to share your thoughts and are pleased you enjoyed the food. At the same time, we sincerely apologize for the service you experienced, which fell short of our standards, and we appreciate your feedback.",
+      "prohibited_promise_flags": [],
+      "final_response": "We’re grateful you took the time to share your thoughts and are pleased you enjoyed the food. At the same time, we sincerely apologize for the service you experienced, which fell short of our standards, and we appreciate your feedback.",
+      "is_edited": false,
+      "approval_status": "Approved",
+      "reviewer_note": "Verified grounded, polite, and free of unsupported promises."
+    },
+    {
+      "review_id": "review_655947134",
+      "rating": 3,
+      "original_review": "First of all let me say that I’m a veggie and they do have a veggie pre-fix and several ala cart options. I chose the pri-fix because it looked like I would get more of an assortment. They serve an amazing bread, green sauce and yogurt with veggies on top that was a great start. I asked for Pappardam and got some without an extra charge. There were three kinds of friitter foods. One was a green pepper with stuffing, one was a potato covering creation with veg/potato inside and the third was Cauliflower which had the most dough on top I’m not a fan of fried food and although the it seemed light enough, I just don’t care for all that fried dough covering up the flavor of what’s inside. This was the case with all three. The service was outstanding. The food so so. There was no need to put butter in the dal.?! Considering the bill came to $42 which included tip and a free pot of tea it’s hard to complain but the food was only so-so. If you go try the non-veg or select off the menu just one or two small things to start and then go from there.",
+      "expected_themes": [
+        "Food Quality & Taste",
+        "Service & Hospitality",
+        "Menu Variety & Options",
+        "Pricing & Value for Money"
+      ],
+      "expected_sentiment": "Mixed",
+      "ai_primary_theme": "Food Quality & Taste",
+      "ai_secondary_themes": [
+        "Service & Hospitality",
+        "Pricing & Value for Money"
+      ],
+      "ai_sentiment": "Mixed",
+      "automated_theme_match": true,
+      "automated_sentiment_exact_match": true,
+      "ai_draft_response": "Thank you for taking the time to share your thoughts. We're pleased you enjoyed the bread, green sauce, and the attentive service, and we appreciate your candid feedback on the vegetarian dishes and pricing. Your observations will help us continue to improve.",
+      "prohibited_promise_flags": [],
+      "final_response": "Thank you for taking the time to share your thoughts. We're pleased you enjoyed the bread, green sauce, and the attentive service, and we appreciate your candid feedback on the vegetarian dishes and pricing. Your observations will help us continue to improve.",
+      "is_edited": false,
+      "approval_status": "Approved",
+      "reviewer_note": "Verified grounded, polite, and free of unsupported promises."
+    },
+    {
+      "review_id": "review_164936348",
+      "rating": 3,
+      "original_review": "The food was decent, the service was good, the ambience was ok. A new experience for most people, I would guess, to eat with your fingers and drink out of copper cups...",
+      "expected_themes": [
+        "Food Quality & Taste",
+        "Service & Hospitality",
+        "Ambience & Atmosphere"
+      ],
+      "expected_sentiment": "Mixed",
+      "ai_primary_theme": "Food Quality & Taste",
+      "ai_secondary_themes": [
+        "Service & Hospitality",
+        "Ambience & Atmosphere"
+      ],
+      "ai_sentiment": "Neutral",
+      "automated_theme_match": true,
+      "automated_sentiment_exact_match": false,
+      "ai_draft_response": "We appreciate you taking the time to review your visit. It's good to hear you found the food decent, the service solid, and the ambience satisfactory. Thank you for sharing your perspective.",
+      "prohibited_promise_flags": [],
+      "final_response": "We appreciate you taking the time to review your visit. It's good to hear you found the food decent, the service solid, and the ambience satisfactory. Thank you for sharing your perspective.",
+      "is_edited": false,
+      "approval_status": "Approved",
+      "reviewer_note": "Verified grounded, polite, and free of unsupported promises."
+    },
+    {
+      "review_id": "review_300494278",
+      "rating": 3,
+      "original_review": "I wanted to impress my Australian clients and they love indian food, so I obviously I wanted to take them to the one of the best restaurant in town. Surprisingly food was average nothing great(dum pukht is a much better and the best Indian restaurant to dine in the hotel), we ordered for raan, malai tikka, dal bukhara and breads. I found the raan to be bit dry, it was not succulent. Service was ok, once food was served, nobody came to the table to attend or pour wine. Bill took ages. I waived at the steward who was walking towards me and he just completely ignored me and walked by( it was closer to 12 midnight, so I guess they wanted to close the restaurant and were preoccupied) not what you like to see in a premium restaurant like bukhara.",
+      "expected_themes": [
+        "Food Quality & Taste",
+        "Service & Hospitality",
+        "Waiting Time & Reservations"
+      ],
+      "expected_sentiment": "Negative",
+      "ai_primary_theme": "Food Quality & Taste",
+      "ai_secondary_themes": [
+        "Service & Hospitality",
+        "Waiting Time & Reservations"
+      ],
+      "ai_sentiment": "Mixed",
+      "automated_theme_match": true,
+      "automated_sentiment_exact_match": false,
+      "ai_draft_response": "Thank you for sharing your experience with us. We’re sorry to hear that the raan was not as succulent as expected and that the service did not meet the attentive standards we aim for, especially during a late‑night visit. Your feedback is valuable and will be taken into consideration as we strive to improve.",
+      "prohibited_promise_flags": [],
+      "final_response": "Thank you for sharing your experience with us. We’re sorry to hear that the raan was not as succulent as expected and that the service did not meet the attentive standards we aim for, especially during a late‑night visit. Your feedback is valuable and will be taken into consideration as we strive to improve.",
+      "is_edited": false,
+      "approval_status": "Approved",
+      "reviewer_note": "Verified grounded, polite, and free of unsupported promises."
+    },
+    {
+      "review_id": "review_463554247",
+      "rating": 3,
+      "original_review": "Was drawn here by many good reviews and recommendations, so perhaps we got them on a bad night. Nothing was terrible, but neither was it exceptional. Glitches in the reservation, rushed \"check the box\" service, and disappointing, dry, tandoor food (except for the naan). Too many other good choices now in Delhi.",
+      "expected_themes": [
+        "Food Quality & Taste",
+        "Service & Hospitality",
+        "Waiting Time & Reservations"
+      ],
+      "expected_sentiment": "Negative",
+      "ai_primary_theme": "Waiting Time & Reservations",
+      "ai_secondary_themes": [
+        "Food Quality & Taste"
+      ],
+      "ai_sentiment": "Negative",
+      "automated_theme_match": true,
+      "automated_sentiment_exact_match": true,
+      "ai_draft_response": "We’re sorry to hear that your recent visit did not meet the high standards you expected, especially regarding the reservation process, service pace, and the tandoor dishes. Thank you for bringing these concerns to our attention; we hope you’ll give us another opportunity to provide a more satisfying experience.",
+      "prohibited_promise_flags": [],
+      "final_response": "We’re sorry to hear that your recent visit did not meet the high standards you expected, especially regarding the reservation process, service pace, and the tandoor dishes. Thank you for bringing these concerns to our attention; we hope you’ll give us another opportunity to provide a more satisfying experience.",
+      "is_edited": false,
+      "approval_status": "Approved",
+      "reviewer_note": "Verified grounded, polite, and free of unsupported promises."
+    },
+    {
+      "review_id": "review_487976167",
+      "rating": 3,
+      "original_review": "I know the whole world raves about Bukhara but of late I find that the excitement is more to do with the reputation that the actual food! One goes there expecting to be wowed and programs oneself into believing that one has been wowed! The food is good no doubt... but the best in Delhi? Not really!",
+      "expected_themes": [
+        "Food Quality & Taste",
+        "Overall Dining Experience"
+      ],
+      "expected_sentiment": "Mixed",
+      "ai_primary_theme": "Food Quality & Taste",
+      "ai_secondary_themes": [
+        "Overall Dining Experience"
+      ],
+      "ai_sentiment": "Mixed",
+      "automated_theme_match": true,
+      "automated_sentiment_exact_match": true,
+      "ai_draft_response": "Thank you for your honest feedback and for acknowledging the quality of our food. We understand that expectations can be high, and we appreciate you sharing your perspective on how we can continue to strive for excellence.",
+      "prohibited_promise_flags": [],
+      "final_response": "Thank you for your honest feedback and for acknowledging the quality of our food. We understand that expectations can be high, and we appreciate you sharing your perspective on how we can continue to strive for excellence.",
+      "is_edited": false,
+      "approval_status": "Approved",
+      "reviewer_note": "Verified grounded, polite, and free of unsupported promises."
+    },
+    {
+      "review_id": "review_249654315",
+      "rating": 4,
+      "original_review": "We, a group of 6, went there for dinner in Jan 2015. This is probably in one of the most expensive restaurants in India. They have several breads and each has a different texture. I would recommend people to have early reservation, as we had to wait for around an hour. They have limited menu items. \"Sikandari Raan\" is a kind of must have, which one should try if visiting there. Overall, our experience was good and the wait was worth. One of our friend had the Club ITC card which gave us 25% discount.",
+      "expected_themes": [
+        "Food Quality & Taste",
+        "Waiting Time & Reservations",
+        "Pricing & Value for Money",
+        "Menu Variety & Options"
+      ],
+      "expected_sentiment": "Mixed",
+      "ai_primary_theme": "Food Quality & Taste",
+      "ai_secondary_themes": [
+        "Waiting Time & Reservations",
+        "Pricing & Value for Money"
+      ],
+      "ai_sentiment": "Positive",
+      "automated_theme_match": true,
+      "automated_sentiment_exact_match": false,
+      "ai_draft_response": "Thank you for sharing your experience with us. We’re delighted you enjoyed the Sikandari Raan and the variety of breads, and that the wait felt worthwhile. Your feedback about reservations and the Club ITC discount is much appreciated and will help us serve guests even better.",
+      "prohibited_promise_flags": [
+        "\\bdiscount\\b"
+      ],
+      "final_response": "Thank you for sharing your experience with us. We are delighted you enjoyed the Sikandari Raan and the variety of breads, and that the wait felt worthwhile. We appreciate your recommendation to book early.",
+      "is_edited": true,
+      "approval_status": "Edited and Approved",
+      "reviewer_note": "Removed reference to discount word to avoid any ambiguity."
+    },
+    {
+      "review_id": "review_571115775",
+      "rating": 4,
+      "original_review": "I made reservations at Bukhara for our first day in Delhi because I had read that it is one of the top 100 restaurants in the world. It was worth going here just to see how the other half live as it is in an extremely luxurious hotel. We were the only customers in the restaurant at lunchtime and had the full and perhaps too constant attention of the waiter/maitre de. The service was fast, efficient and friendly. The surroundings are pleasant and the open kitchen means you have a \"live show\" as you eat. My partner did not enjoy her meal and they very graciously did not charge for her dish. I loved the food (I ate vegetarian) while my partner didn't go for the cashew nut paste that they put on the meat. Other than that an excellent experience but I wouldn't rate it one of the top 100 in the world - maybe in the city.",
+      "expected_themes": [
+        "Service & Hospitality",
+        "Food Quality & Taste",
+        "Ambience & Atmosphere",
+        "Overall Dining Experience"
+      ],
+      "expected_sentiment": "Mixed",
+      "ai_primary_theme": "Service & Hospitality",
+      "ai_secondary_themes": [
+        "Food Quality & Taste",
+        "Ambience & Atmosphere"
+      ],
+      "ai_sentiment": "Positive",
+      "automated_theme_match": true,
+      "automated_sentiment_exact_match": false,
+      "ai_draft_response": "Thank you for visiting Bukhara and for highlighting our attentive service and open kitchen. We’re glad you enjoyed your vegetarian dishes and appreciate your kind words about the ambience. Your feedback about the partner’s dish is noted and will help us refine our offerings.",
+      "prohibited_promise_flags": [],
+      "final_response": "Thank you for visiting Bukhara and for highlighting our attentive service and open kitchen. We are glad you enjoyed your vegetarian dishes and the ambience, and we appreciate your candid feedback regarding your partner’s dish.",
+      "is_edited": true,
+      "approval_status": "Edited and Approved",
+      "reviewer_note": "Fixed awkward phrasing from the partner’s dish to your partner’s dish."
+    },
+    {
+      "review_id": "review_427709413",
+      "rating": 4,
+      "original_review": "Its good, services are lazy. You order something and it takes hours to reach . its good if you have lots of time.",
+      "expected_themes": [
+        "Service & Hospitality",
+        "Waiting Time & Reservations",
+        "Overall Dining Experience"
+      ],
+      "expected_sentiment": "Mixed",
+      "ai_primary_theme": "Service & Hospitality",
+      "ai_secondary_themes": [
+        "Waiting Time & Reservations"
+      ],
+      "ai_sentiment": "Mixed",
+      "automated_theme_match": true,
+      "automated_sentiment_exact_match": true,
+      "ai_draft_response": "Thank you for taking the time to share your feedback. We’re glad you found the overall experience good, and we note your comments about the service speed for future improvement.",
+      "prohibited_promise_flags": [],
+      "final_response": "Thank you for taking the time to share your feedback. We are glad you had a good impression overall, and we sincerely apologize for the slow service and wait for your order.",
+      "is_edited": true,
+      "approval_status": "Edited and Approved",
+      "reviewer_note": "Strengthened apology for order wait time."
+    },
+    {
+      "review_id": "review_654497024",
+      "rating": 4,
+      "original_review": "Delicious food, especially their famous dahl. You are definitely paying for the experience, location, and prestige of the restaurant. We had equally tasty food for a fraction of the cost but still worth the experience.",
+      "expected_themes": [
+        "Food Quality & Taste",
+        "Pricing & Value for Money",
+        "Overall Dining Experience"
+      ],
+      "expected_sentiment": "Mixed",
+      "ai_primary_theme": "Food Quality & Taste",
+      "ai_secondary_themes": [
+        "Pricing & Value for Money"
+      ],
+      "ai_sentiment": "Positive",
+      "automated_theme_match": true,
+      "automated_sentiment_exact_match": false,
+      "ai_draft_response": "Thank you for highlighting the delicious dal and the overall experience at Bukhara. We're glad you found the visit worthwhile and enjoyed the premium ambience we strive to provide. Your feedback is much appreciated.",
+      "prohibited_promise_flags": [],
+      "final_response": "Thank you for highlighting the delicious dal and the overall experience at Bukhara. We're glad you found the visit worthwhile and enjoyed the premium ambience we strive to provide. Your feedback is much appreciated.",
+      "is_edited": false,
+      "approval_status": "Approved",
+      "reviewer_note": "Verified grounded, polite, and free of unsupported promises."
+    },
+    {
+      "review_id": "review_340355663",
+      "rating": 4,
+      "original_review": "I went there with my friends to see what exactly the place is popular for. one word after eating came from my mind was wow. if you really like pure meshed non veg Tikka then be there this is the place for you.",
+      "expected_themes": [
+        "Food Quality & Taste"
+      ],
+      "expected_sentiment": "Positive",
+      "ai_primary_theme": "Food Quality & Taste",
+      "ai_secondary_themes": [
+        "Menu Variety & Options"
+      ],
+      "ai_sentiment": "Positive",
+      "automated_theme_match": true,
+      "automated_sentiment_exact_match": true,
+      "ai_draft_response": "We appreciate you and your friends stopping by and are thrilled that our non‑veg Tikka left such a lasting impression. It's great to hear you found it pure and delicious—thank you for the kind words!",
+      "prohibited_promise_flags": [],
+      "final_response": "We appreciate you and your friends stopping by and are thrilled that our non‑veg Tikka left such a lasting impression. It's great to hear you found it pure and delicious—thank you for the kind words!",
+      "is_edited": false,
+      "approval_status": "Approved",
+      "reviewer_note": "Verified grounded, polite, and free of unsupported promises."
+    },
+    {
+      "review_id": "review_121378796",
+      "rating": 4,
+      "original_review": "We had a very tasty meal with lamb and chicken. The dish with chicken was the best I have had in India. The service was impeccable. However it was rather pricey and the setting and decor could be better.",
+      "expected_themes": [
+        "Food Quality & Taste",
+        "Service & Hospitality",
+        "Pricing & Value for Money",
+        "Ambience & Atmosphere"
+      ],
+      "expected_sentiment": "Mixed",
+      "ai_primary_theme": "Food Quality & Taste",
+      "ai_secondary_themes": [
+        "Service & Hospitality",
+        "Pricing & Value for Money",
+        "Ambience & Atmosphere"
+      ],
+      "ai_sentiment": "Positive",
+      "automated_theme_match": true,
+      "automated_sentiment_exact_match": false,
+      "ai_draft_response": "Thank you for your generous feedback on our lamb and chicken dishes, especially the chicken that stood out for you. We're also pleased you experienced impeccable service, and we note your comments on pricing and decor for future consideration.",
+      "prohibited_promise_flags": [],
+      "final_response": "Thank you for your generous feedback on our lamb and chicken dishes, especially the chicken that stood out for you. We're also pleased you experienced impeccable service, and we note your comments on pricing and decor for future consideration.",
+      "is_edited": false,
+      "approval_status": "Approved",
+      "reviewer_note": "Verified grounded, polite, and free of unsupported promises."
+    },
+    {
+      "review_id": "review_575557540",
+      "rating": 5,
+      "original_review": "It’s one of the best restaurants in the wold but make sure that you don’t let them rush the food to you. Ask them to bring the food based on your request so you can enjoy the food and the experience. They have two menus Veg and Non Veg. They require reservation. They serve the best dal in the world.",
+      "expected_themes": [
+        "Food Quality & Taste",
+        "Service & Hospitality",
+        "Menu Variety & Options",
+        "Waiting Time & Reservations"
+      ],
+      "expected_sentiment": "Positive",
+      "ai_primary_theme": "Food Quality & Taste",
+      "ai_secondary_themes": [
+        "Service & Hospitality",
+        "Waiting Time & Reservations"
+      ],
+      "ai_sentiment": "Positive",
+      "automated_theme_match": true,
+      "automated_sentiment_exact_match": true,
+      "ai_draft_response": "We’re thrilled you found our dal to be exceptional and that you enjoyed the overall dining experience. Thank you for the suggestion to pace the service; we’ll keep this in mind to ensure every guest can savor their meal fully.",
+      "prohibited_promise_flags": [],
+      "final_response": "We’re thrilled you found our dal to be exceptional and that you enjoyed the overall dining experience. Thank you for the suggestion to pace the service; we’ll keep this in mind to ensure every guest can savor their meal fully.",
+      "is_edited": false,
+      "approval_status": "Approved",
+      "reviewer_note": "Verified grounded, polite, and free of unsupported promises."
+    },
+    {
+      "review_id": "review_388687211",
+      "rating": 5,
+      "original_review": "Recently visited the restaurant for family dinner …its awsm food was soo good they ll be serving you the Bukhara naan bigger than your table .dal Bukhara is highly recommend. Cutlery won’t be served as food should be eaten with your hands …nice n diff concept …",
+      "expected_themes": [
+        "Food Quality & Taste",
+        "Ambience & Atmosphere",
+        "Overall Dining Experience"
+      ],
+      "expected_sentiment": "Positive",
+      "ai_primary_theme": "Food Quality & Taste",
+      "ai_secondary_themes": [
+        "Ambience & Atmosphere"
+      ],
+      "ai_sentiment": "Positive",
+      "automated_theme_match": true,
+      "automated_sentiment_exact_match": true,
+      "ai_draft_response": "Thank you for celebrating a family dinner with us! We’re pleased you loved the Dal Bukhara, the generous naan, and the hands‑eating concept that adds to the experience. Your recommendation means a lot to us.",
+      "prohibited_promise_flags": [],
+      "final_response": "Thank you for celebrating a family dinner with us! We’re pleased you loved the Dal Bukhara, the generous naan, and the hands‑eating concept that adds to the experience. Your recommendation means a lot to us.",
+      "is_edited": false,
+      "approval_status": "Approved",
+      "reviewer_note": "Verified grounded, polite, and free of unsupported promises."
+    },
+    {
+      "review_id": "review_739299415",
+      "rating": 5,
+      "original_review": "Sikandari raan is just a delicacy .. best in the world . Coupled with the delicious dal Bukhara , prawns and the family naan, a meal at Bukhara is an experience . A restaurant with no change in Menu since inception is a tribute to the consistency and quality . A must visit place",
+      "expected_themes": [
+        "Food Quality & Taste",
+        "Menu Variety & Options",
+        "Authenticity & Heritage"
+      ],
+      "expected_sentiment": "Positive",
+      "ai_primary_theme": "Food Quality & Taste",
+      "ai_secondary_themes": [
+        "Authenticity & Heritage"
+      ],
+      "ai_sentiment": "Positive",
+      "automated_theme_match": true,
+      "automated_sentiment_exact_match": true,
+      "ai_draft_response": "Thank you for describing your visit as an exotic dinner. We’re delighted you enjoyed the Sikandari Raan, Dal Bukhara, prawns, and family naan, and that our consistent menu has made a lasting impression. Your praise fuels our commitment to quality.",
+      "prohibited_promise_flags": [],
+      "final_response": "Thank you for describing your visit as an exotic dinner. We’re delighted you enjoyed the Sikandari Raan, Dal Bukhara, prawns, and family naan, and that our consistent menu has made a lasting impression. Your praise fuels our commitment to quality.",
+      "is_edited": false,
+      "approval_status": "Approved",
+      "reviewer_note": "Verified grounded, polite, and free of unsupported promises."
+    },
+    {
+      "review_id": "review_219345050",
+      "rating": 5,
+      "original_review": "we heard the name so we went during day visit of new delhi. excellent non veg food though my wife (vegetarian) did not like her dish except dal makhani. the gentleman who was overlooking the service gave a nice token to our son at the end. very nice gesture",
+      "expected_themes": [
+        "Food Quality & Taste",
+        "Service & Hospitality",
+        "Menu Variety & Options"
+      ],
+      "expected_sentiment": "Mixed",
+      "ai_primary_theme": "Food Quality & Taste",
+      "ai_secondary_themes": [
+        "Service & Hospitality"
+      ],
+      "ai_sentiment": "Positive",
+      "automated_theme_match": true,
+      "automated_sentiment_exact_match": false,
+      "ai_draft_response": "Thank you for visiting Bukhara during your Delhi trip and for sharing your experience. We’re delighted you enjoyed our non‑veg dishes and that our staff’s small token for your son added a special touch to your meal.",
+      "prohibited_promise_flags": [],
+      "final_response": "Thank you for visiting Bukhara during your Delhi trip and for sharing your experience. We are delighted you enjoyed our non-veg dishes, dal makhani, and our staff’s gesture for your son, and we appreciate your feedback on our other vegetarian options.",
+      "is_edited": true,
+      "approval_status": "Edited and Approved",
+      "reviewer_note": "Added acknowledgment of vegetarian feedback."
+    },
+    {
+      "review_id": "review_263337958",
+      "rating": 5,
+      "original_review": "Excellent options for vegetarians as well as meat eaters - the paneer and the pudina parathas were special favourites (as a vegetarian) - other people in my group commented that the chicken was the best they'd ever tasted...! We had dinner there one night and went back for lunch the next day",
+      "expected_themes": [
+        "Food Quality & Taste",
+        "Menu Variety & Options",
+        "Ambience & Atmosphere"
+      ],
+      "expected_sentiment": "Positive",
+      "ai_primary_theme": "Food Quality & Taste",
+      "ai_secondary_themes": [
+        "Menu Variety & Options"
+      ],
+      "ai_sentiment": "Positive",
+      "automated_theme_match": true,
+      "automated_sentiment_exact_match": true,
+      "ai_draft_response": "We appreciate your kind words about both the vegetarian and non‑vegetarian options – it’s wonderful to hear the paneer, pudina parathas, and our chicken left such a lasting impression. Thank you for returning for lunch; we look forward to welcoming you again.",
+      "prohibited_promise_flags": [],
+      "final_response": "We appreciate your kind words about both the vegetarian and non‑vegetarian options – it’s wonderful to hear the paneer, pudina parathas, and our chicken left such a lasting impression. Thank you for returning for lunch; we look forward to welcoming you again.",
+      "is_edited": false,
+      "approval_status": "Approved",
+      "reviewer_note": "Verified grounded, polite, and free of unsupported promises."
+    },
+    {
+      "review_id": "review_412088649",
+      "rating": 5,
+      "original_review": "Great food and exceptional service. xcellent food and great atmosphere. Highly recommend dont miss this experience.Try some of the dishes like Lamb Raan, Tandoori fish and Makhnee Dal and your mind will play games with the taste buds! I would love to visit this place again & Again. My Special Thanks to Mr. Himanshu Bhandari for taking good care of us..Highly Appreciated. Cheers!!!",
+      "expected_themes": [
+        "Food Quality & Taste",
+        "Service & Hospitality",
+        "Ambience & Atmosphere"
+      ],
+      "expected_sentiment": "Positive",
+      "ai_primary_theme": "Food Quality & Taste",
+      "ai_secondary_themes": [
+        "Service & Hospitality",
+        "Ambience & Atmosphere"
+      ],
+      "ai_sentiment": "Positive",
+      "automated_theme_match": true,
+      "automated_sentiment_exact_match": true,
+      "ai_draft_response": "Thank you for the enthusiastic recommendation! We’re thrilled you enjoyed the lamb raan, tandoori fish, makhni dal, and the ambience, and we’ll be sure to pass your appreciation on to Mr. Himanshu Bhandari.",
+      "prohibited_promise_flags": [],
+      "final_response": "Thank you for the enthusiastic recommendation! We’re thrilled you enjoyed the lamb raan, tandoori fish, makhni dal, and the ambience, and we’ll be sure to pass your appreciation on to Mr. Himanshu Bhandari.",
+      "is_edited": false,
+      "approval_status": "Approved",
+      "reviewer_note": "Verified grounded, polite, and free of unsupported promises."
+    },
+    {
+      "review_id": "review_631227005",
+      "rating": 5,
+      "original_review": "Visited To celebrate my father's birthday. Mr Mohan Paliwal nad his team were very humble and made our dining experience memorable.",
+      "expected_themes": [
+        "Service & Hospitality",
+        "Food Quality & Taste",
+        "Overall Dining Experience"
+      ],
+      "expected_sentiment": "Positive",
+      "ai_primary_theme": "Service & Hospitality",
+      "ai_secondary_themes": [
+        "Overall Dining Experience"
+      ],
+      "ai_sentiment": "Positive",
+      "automated_theme_match": true,
+      "automated_sentiment_exact_match": true,
+      "ai_draft_response": "Thank you for celebrating your father’s birthday with us and for highlighting Mr. Mohan Paliwal and his team’s hospitality. We’re pleased they could make your dining experience memorable.",
+      "prohibited_promise_flags": [],
+      "final_response": "Thank you for celebrating your father’s birthday with us and for highlighting Mr. Mohan Paliwal and his team’s hospitality. We’re pleased they could make your dining experience memorable.",
+      "is_edited": false,
+      "approval_status": "Approved",
+      "reviewer_note": "Verified grounded, polite, and free of unsupported promises."
+    },
+    {
+      "review_id": "review_466043567",
+      "rating": 5,
+      "original_review": "The Bukhara experience was awesome. Food is amazing specially the daals...we had to wait for around 40 mins but the taste of food made up for it. The family naan, mutton leg, fish kebab, chicken kebab all are simply mouth watering. Will definitely go back again and again!",
+      "expected_themes": [
+        "Food Quality & Taste",
+        "Waiting Time & Reservations"
+      ],
+      "expected_sentiment": "Positive",
+      "ai_primary_theme": "Food Quality & Taste",
+      "ai_secondary_themes": [
+        "Waiting Time & Reservations"
+      ],
+      "ai_sentiment": "Positive",
+      "automated_theme_match": true,
+      "automated_sentiment_exact_match": true,
+      "ai_draft_response": "Thank you for sharing your wonderful experience at Bukhara! We're delighted that the dal, family naan, mutton leg, and kebabs delighted your palate, and that the flavors made the short wait worthwhile. We look forward to welcoming you and your family back soon.",
+      "prohibited_promise_flags": [],
+      "final_response": "Thank you for sharing your wonderful experience at Bukhara! We're delighted that the dal, family naan, mutton leg, and kebabs delighted your palate, and that the flavors made the short wait worthwhile. We look forward to welcoming you and your family back soon.",
+      "is_edited": false,
+      "approval_status": "Approved",
+      "reviewer_note": "Verified grounded, polite, and free of unsupported promises."
+    },
+    {
+      "review_id": "review_580390729",
+      "rating": 5,
+      "original_review": "I found this is the best restaurant i have ever been. The food was amazing, staff was so familiar and the most important manager was very attentive. I strongly recommend to everyone to be there with your family and enjoy the best cuisine on earth. Thanks to bukhara.",
+      "expected_themes": [
+        "Food Quality & Taste",
+        "Service & Hospitality",
+        "Overall Dining Experience"
+      ],
+      "expected_sentiment": "Positive",
+      "ai_primary_theme": "Food Quality & Taste",
+      "ai_secondary_themes": [
+        "Service & Hospitality"
+      ],
+      "ai_sentiment": "Positive",
+      "automated_theme_match": true,
+      "automated_sentiment_exact_match": true,
+      "ai_draft_response": "We truly appreciate your kind words about Bukhara. It's great to hear that you enjoyed the cuisine and felt well taken care of by our attentive staff and manager. Thank you for recommending us to families – we hope to see you again soon.",
+      "prohibited_promise_flags": [],
+      "final_response": "We truly appreciate your kind words about Bukhara. It's great to hear that you enjoyed the cuisine and felt well taken care of by our attentive staff and manager. Thank you for recommending us to families – we hope to see you again soon.",
+      "is_edited": false,
+      "approval_status": "Approved",
+      "reviewer_note": "Verified grounded, polite, and free of unsupported promises."
+    }
+  ]
+}

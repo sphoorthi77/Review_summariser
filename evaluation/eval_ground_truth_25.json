@@ -1,0 +1,177 @@
+[
+  {
+    "review_id": "review_350510905",
+    "rating_review": 1,
+    "expected_themes": ["Pricing & Value for Money", "Service & Hospitality", "Food Quality & Taste"],
+    "expected_sentiment": "Negative",
+    "notes": "Complains over-rated, over-priced, rude staff, poor food except dal bukhara."
+  },
+  {
+    "review_id": "review_358099250",
+    "rating_review": 1,
+    "expected_themes": ["Service & Hospitality", "Waiting Time & Reservations"],
+    "expected_sentiment": "Negative",
+    "notes": "20-26 min hold when calling for table reservation."
+  },
+  {
+    "review_id": "review_327839045",
+    "rating_review": 2,
+    "expected_themes": ["Ambience & Atmosphere", "Pricing & Value for Money", "Food Quality & Taste"],
+    "expected_sentiment": "Negative",
+    "notes": "Uncomfortable stool seating, absence of cutlery, inflated prices with taxes."
+  },
+  {
+    "review_id": "review_188205094",
+    "rating_review": 2,
+    "expected_themes": ["Food Quality & Taste", "Service & Hospitality", "Pricing & Value for Money"],
+    "expected_sentiment": "Negative",
+    "notes": "Bland dal & poor lamb, pricey, though hall staff is attentive."
+  },
+  {
+    "review_id": "review_22735802",
+    "rating_review": 2,
+    "expected_themes": ["Service & Hospitality", "Food Quality & Taste", "Pricing & Value for Money"],
+    "expected_sentiment": "Mixed",
+    "notes": "Food is great though expensive; service described as miserable and arrogant."
+  },
+  {
+    "review_id": "review_655947134",
+    "rating_review": 3,
+    "expected_themes": ["Food Quality & Taste", "Service & Hospitality", "Menu Variety & Options", "Pricing & Value for Money"],
+    "expected_sentiment": "Mixed",
+    "notes": "Vegetarian options, outstanding service, great bread, so-so fried items & butter in dal."
+  },
+  {
+    "review_id": "review_164936348",
+    "rating_review": 3,
+    "expected_themes": ["Food Quality & Taste", "Service & Hospitality", "Ambience & Atmosphere"],
+    "expected_sentiment": "Mixed",
+    "notes": "Decent food, good service, ok ambience, novel no-cutlery copper-cup experience."
+  },
+  {
+    "review_id": "review_300494278",
+    "rating_review": 3,
+    "expected_themes": ["Food Quality & Taste", "Service & Hospitality", "Waiting Time & Reservations"],
+    "expected_sentiment": "Negative",
+    "notes": "Average food (dry raan), ignored by steward, bill took ages."
+  },
+  {
+    "review_id": "review_463554247",
+    "rating_review": 3,
+    "expected_themes": ["Food Quality & Taste", "Service & Hospitality", "Waiting Time & Reservations"],
+    "expected_sentiment": "Negative",
+    "notes": "Reservation glitches, rushed service, dry tandoor food except naan."
+  },
+  {
+    "review_id": "review_487976167",
+    "rating_review": 3,
+    "expected_themes": ["Food Quality & Taste", "Overall Dining Experience"],
+    "expected_sentiment": "Mixed",
+    "notes": "Food is good, but feels reputation/hype exceeds actual wow factor."
+  },
+  {
+    "review_id": "review_249654315",
+    "rating_review": 4,
+    "expected_themes": ["Food Quality & Taste", "Waiting Time & Reservations", "Pricing & Value for Money", "Menu Variety & Options"],
+    "expected_sentiment": "Mixed",
+    "notes": "Expensive, limited menu, 1-hour wait without reservation, great breads & Sikandari Raan."
+  },
+  {
+    "review_id": "review_571115775",
+    "rating_review": 4,
+    "expected_themes": ["Service & Hospitality", "Food Quality & Taste", "Ambience & Atmosphere", "Overall Dining Experience"],
+    "expected_sentiment": "Mixed",
+    "notes": "Luxurious ambience, fast friendly service, partner disliked dish (comped by staff), good but not top-100."
+  },
+  {
+    "review_id": "review_427709413",
+    "rating_review": 4,
+    "expected_themes": ["Service & Hospitality", "Waiting Time & Reservations", "Overall Dining Experience"],
+    "expected_sentiment": "Mixed",
+    "notes": "4-star rating yet criticizes lazy service and hours-long wait for orders."
+  },
+  {
+    "review_id": "review_654497024",
+    "rating_review": 4,
+    "expected_themes": ["Food Quality & Taste", "Pricing & Value for Money", "Overall Dining Experience"],
+    "expected_sentiment": "Mixed",
+    "notes": "Delicious food/dal, paying for prestige/location, cheaper tasty alternatives exist."
+  },
+  {
+    "review_id": "review_340355663",
+    "rating_review": 4,
+    "expected_themes": ["Food Quality & Taste"],
+    "expected_sentiment": "Positive",
+    "notes": "Short review praising non-veg Tikka."
+  },
+  {
+    "review_id": "review_121378796",
+    "rating_review": 4,
+    "expected_themes": ["Food Quality & Taste", "Service & Hospitality", "Pricing & Value for Money", "Ambience & Atmosphere"],
+    "expected_sentiment": "Mixed",
+    "notes": "Best chicken & tasty lamb, impeccable service, but pricey and decor could improve."
+  },
+  {
+    "review_id": "review_575557540",
+    "rating_review": 5,
+    "expected_themes": ["Food Quality & Taste", "Service & Hospitality", "Menu Variety & Options", "Waiting Time & Reservations"],
+    "expected_sentiment": "Positive",
+    "notes": "Best dal, veg/non-veg menus, requires reservation, tip not to let staff rush food."
+  },
+  {
+    "review_id": "review_388687211",
+    "rating_review": 5,
+    "expected_themes": ["Food Quality & Taste", "Ambience & Atmosphere", "Overall Dining Experience"],
+    "expected_sentiment": "Positive",
+    "notes": "Awesome food (giant naan, dal bukhara) and unique no-cutlery dining concept."
+  },
+  {
+    "review_id": "review_739299415",
+    "rating_review": 5,
+    "expected_themes": ["Food Quality & Taste", "Menu Variety & Options", "Authenticity & Heritage"],
+    "expected_sentiment": "Positive",
+    "notes": "Sikandari raan, dal, prawns, family naan; praises unchanged menu consistency."
+  },
+  {
+    "review_id": "review_219345050",
+    "rating_review": 5,
+    "expected_themes": ["Food Quality & Taste", "Service & Hospitality", "Menu Variety & Options"],
+    "expected_sentiment": "Mixed",
+    "notes": "Excellent non-veg & nice gesture to son, though vegetarian wife disliked dishes except dal."
+  },
+  {
+    "review_id": "review_263337958",
+    "rating_review": 5,
+    "expected_themes": ["Food Quality & Taste", "Menu Variety & Options", "Ambience & Atmosphere"],
+    "expected_sentiment": "Positive",
+    "notes": "Great vegetarian & meat options (paneer, pudina paratha, chicken), lovely ambience/decor."
+  },
+  {
+    "review_id": "review_412088649",
+    "rating_review": 5,
+    "expected_themes": ["Food Quality & Taste", "Service & Hospitality", "Ambience & Atmosphere"],
+    "expected_sentiment": "Positive",
+    "notes": "Great food (Raan, fish, dal), atmosphere, and specific thanks to staff member."
+  },
+  {
+    "review_id": "review_631227005",
+    "rating_review": 5,
+    "expected_themes": ["Service & Hospitality", "Food Quality & Taste", "Overall Dining Experience"],
+    "expected_sentiment": "Positive",
+    "notes": "Birthday celebration, humble team service, memorable dining experience."
+  },
+  {
+    "review_id": "review_466043567",
+    "rating_review": 5,
+    "expected_themes": ["Food Quality & Taste", "Waiting Time & Reservations"],
+    "expected_sentiment": "Positive",
+    "notes": "Amazing food (daal, naan, mutton, kebabs); 40 min wait but food made up for it."
+  },
+  {
+    "review_id": "review_580390729",
+    "rating_review": 5,
+    "expected_themes": ["Food Quality & Taste", "Service & Hospitality", "Overall Dining Experience"],
+    "expected_sentiment": "Positive",
+    "notes": "Amazing food, familiar staff, attentive manager, family recommendation."
+  }
+]
